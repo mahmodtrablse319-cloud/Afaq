@@ -1,0 +1,1 @@
+{"name":"afaq","version":"1.0.0","description":"آفاق - شحن الألعاب والتطبيقات بسوريا","scripts":{"start":"node server.js","test":"node scripts/smoke-test.js"},"engines":{"node":">=18"}}
